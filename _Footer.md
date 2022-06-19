@@ -1,1 +1,1 @@
-Last updated 2022. Made with ♥️ by OnFire124. Pteroly 2020-2022
+Last updated 2022. Made with ♥️ by OnFire124. Pteroly 2020-2022.
